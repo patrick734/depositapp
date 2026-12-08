@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 20110329,
+  "owner": "0xEB0fADc52349Bf0DeDF4F198A4A4245a9DC9412f",
+  "treasury": "0xEB0fADc52349Bf0DeDF4F198A4A4245a9DC9412f",
+  "DepositsFeeVault": "0xf94484d8d03Db6e83370Ae637d93480e473e737D",
+  "Deposits": "0x3E58d268Ec93d9365096302b86A1B22BD5130D15",
+  "feeBps": 50,
+  "token": ""
+}
